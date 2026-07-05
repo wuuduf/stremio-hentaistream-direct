@@ -1,0 +1,7 @@
+name = "hentaistream-direct"
+main = "src/worker.js"
+compatibility_date = "2024-11-01"
+
+# Deploy with:  npx wrangler deploy
+# After deploy, your addon manifest URL will be:
+#   https://hentaistream-direct.<your-subdomain>.workers.dev/manifest.json

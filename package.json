@@ -1,0 +1,13 @@
+{
+  "name": "stremio-hentaistream-direct",
+  "version": "1.0.0",
+  "description": "Improved fork of the HentaiStream Stremio addon: junk streams removed, true HTTP direct links preferred, self-hosted stream proxy only where required.",
+  "type": "module",
+  "main": "src/worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node test/run.mjs"
+  },
+  "license": "MIT"
+}
